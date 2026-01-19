@@ -1,0 +1,378 @@
+/* Загальні стилі, які застосовуються до всіх пристроїв */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0.2;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+h1 {
+    animation: fadeIn 2s ease-in;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+nav {
+    text-align: center;
+    background-color: #f5f5f5;
+    padding: 15px 0;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #000;
+    font-size: 18px;
+}
+
+.hero-image {
+    background-image: url('./images/japancalc-893x600.jpg');
+    height: 400px;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+.hero-text {
+    text-align: center;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(255, 255, 255);
+    font-size: 32px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+}
+
+.content {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px;
+    justify-content: center;
+}
+
+.article {
+    width: 300px;
+    margin: 15px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+.article:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+    box-shadow: 4px 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.article img {
+    width: 100%;
+    height: 300px;
+}
+
+.article h3 {
+    text-align: center;
+    position: absolute;
+    top: auto;
+    left: auto;
+    transform: translate(0%, -150%);
+    color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    width: 260px;
+    font-size: 15px;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #fff;
+    border-top: 1px solid #ddd;
+    margin-top: 20px;
+}
+
+.footer a {
+    text-decoration: none;
+    color: #000;
+    margin: 0 10px;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+/* Адаптивні стилі */
+
+/* Десктопна версія (від 1200px і більше) */
+@media screen and (min-width: 1200px) {
+    .content {
+        grid-template-columns: repeat(3, 1fr); /* Відображення статей у 3 колонки */
+    }
+
+    .hero-text {
+        font-size: 40px; /* Збільшуємо розмір шрифту для великих екранів */
+    }
+
+    nav a {
+        font-size: 20px; /* Збільшуємо розмір шрифта навігації */
+    }
+
+    header h1 {
+        font-size: 48px; /* Збільшуємо заголовок */
+    }
+}
+
+/* Планшетна версія (від 768px до 1199px) */
+@media screen and (min-width: 768px) and (max-width: 1199px) {
+    .content {
+        grid-template-columns: repeat(2, 1fr); /* Відображення статей у 2 колонки */
+    }
+
+    .hero-text {
+        font-size: 36px; /* Оптимізація розміру шрифту для планшетів */
+    }
+
+    nav a {
+        font-size: 18px; /* Стандартний розмір шрифту для планшетів */
+    }
+
+    header h1 {
+        font-size: 40px;
+    }
+
+    .article {
+        width: 100%; /* Статті займають всю ширину на планшетах */
+    }
+}
+
+/* Мобільна версія (до 768px) */
+@media screen and (max-width: 767px) {
+    .content {
+        display: block; /* Відображаємо статті в один стовпчик */
+    }
+
+    .hero-text {
+        font-size: 24px; /* Менший розмір шрифту для мобільних */
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+        font-size: 16px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    .article {
+        width: 100%; /* Статті займають всю ширину на мобільних */
+    }
+}
+
+/* Галерея */
+.gallery {
+    padding: 40px 20px;
+    text-align: center;
+    background: #f5f5f5;
+}
+.gallery h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+.gallery-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+.gallery-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* Відгуки */
+.reviews {
+    padding: 40px 20px;
+    background: #fff;
+}
+.reviews h2 {
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.review {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    border-left: 4px solid #e63946;
+    background: #fafafa;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.review p {
+    font-style: italic;
+    margin-bottom: 10px;
+}
+.review span {
+    display: block;
+    text-align: right;
+    font-weight: bold;
+    color: #444;
+}
+
+/* Карта */
+.map {
+    padding: 40px 20px;
+    background: #f5f5f5;
+    text-align: center;
+}
+.map h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.map iframe {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Про сайт */
+.about {
+    padding: 40px 20px;
+    text-align: center;
+    background: #fff;
+}
+.about h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+.about p {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/*модальне вікно */
+
+.btn{
+  display:inline-block;
+  padding:10px 16px;
+  border:0;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+/* Модалка */
+.modal-backdrop{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.55);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  z-index:9999;
+}
+
+.modal-backdrop.is-open{
+  display:flex;
+}
+
+.modal{
+  width:min(820px, 100%);
+  max-height:85vh;
+  overflow:auto;
+  background:#fff;
+  border-radius:16px;
+  padding:22px 22px 18px;
+  position:relative;
+  box-shadow:0 20px 60px rgba(0,0,0,.35);
+}
+
+.modal-close{
+  position:absolute;
+  top:10px;
+  right:12px;
+  width:38px;
+  height:38px;
+  border:0;
+  border-radius:10px;
+  cursor:pointer;
+  background:rgba(0,0,0,.06);
+  font-size:22px;
+  line-height:38px;
+}
+
+.modal-subtitle{
+  margin-top:6px;
+  opacity:.85;
+}
+
+.modal-content h3{
+  margin-top:18px;
+  margin-bottom:8px;
+}
+
+.tip-grid{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:12px;
+}
+
+.tip-card{
+  background:rgba(0,0,0,.04);
+  border-radius:14px;
+  padding:12px;
+}
+
+.formula{
+  background:rgba(0,0,0,.04);
+  border-radius:12px;
+  padding:12px;
+}
+
+.modal-actions{
+  margin-top:18px;
+  display:flex;
+  justify-content:flex-end;
+  gap:10px;
+}
+
+.btn-secondary{
+  background:rgba(0,0,0,.08);
+}
+
+/* Адаптив */
+@media (max-width: 720px){
+  .tip-grid{ grid-template-columns:1fr; }
+}
