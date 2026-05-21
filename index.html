@@ -14,6 +14,10 @@
 <a href="fun.html">Розваги</a>
 <a href="culture.html">Культура</a>
 <a href="routes.html">Маршрути</a>
+<span class="auth-nav" id="authNav">
+    <button class="auth-link" id="openLogin" type="button">Вхід</button>
+    <button class="auth-link auth-link-primary" id="openRegister" type="button">Реєстрація</button>
+</span>
 
         </nav>
     </header>
@@ -169,6 +173,51 @@
     <div class="modal-actions">
       <button class="btn btn-secondary" type="button" id="closeBudgetInfo2">Закрити</button>
     </div>
+  </div>
+</div>
+<div class="modal-backdrop" id="authModal" aria-hidden="true">
+  <div class="modal auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <button class="modal-close" type="button" id="closeAuthModal" aria-label="Закрити">x</button>
+
+    <div class="auth-tabs" role="tablist" aria-label="Авторизація">
+      <button class="auth-tab is-active" id="loginTab" type="button">Вхід</button>
+      <button class="auth-tab" id="registerTab" type="button">Реєстрація</button>
+    </div>
+
+    <h2 id="authTitle">Вхід</h2>
+    <p class="auth-message" id="authMessage"></p>
+
+    <form class="auth-form is-active" id="loginForm">
+      <label>
+        Email
+        <input type="email" name="email" required autocomplete="email">
+      </label>
+      <label>
+        Пароль
+        <input type="password" name="password" required autocomplete="current-password">
+      </label>
+      <button class="btn auth-submit" type="submit">Увійти</button>
+    </form>
+
+    <form class="auth-form" id="registerForm">
+      <label>
+        Ім'я
+        <input type="text" name="name" required autocomplete="name">
+      </label>
+      <label>
+        Email
+        <input type="email" name="email" required autocomplete="email">
+      </label>
+      <label>
+        Пароль
+        <input type="password" name="password" required minlength="6" autocomplete="new-password">
+      </label>
+      <label>
+        Повторіть пароль
+        <input type="password" name="confirmPassword" required minlength="6" autocomplete="new-password">
+      </label>
+      <button class="btn auth-submit" type="submit">Зареєструватися</button>
+    </form>
   </div>
 </div>
 <script src="script.js"></script>

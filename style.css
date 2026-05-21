@@ -44,6 +44,33 @@ nav a {
     font-size: 18px;
 }
 
+.auth-nav {
+    display: inline-flex;
+    gap: 8px;
+    margin-left: 14px;
+    vertical-align: middle;
+}
+
+.auth-link {
+    border: 1px solid #222;
+    background: #fff;
+    color: #111;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.auth-link-primary {
+    background: #111;
+    color: #fff;
+}
+
+.auth-link:hover {
+    transform: translateY(-1px);
+}
+
 .hero-image {
     background-image: url('./images/japancalc-893x600.jpg');
     height: 400px;
@@ -372,7 +399,90 @@ nav a {
   background:rgba(0,0,0,.08);
 }
 
+.auth-modal {
+  max-width: 460px;
+}
+
+.auth-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.auth-tab {
+  border: 1px solid rgba(0,0,0,.14);
+  background: rgba(0,0,0,.04);
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.auth-tab.is-active {
+  background: #111;
+  color: #fff;
+}
+
+.auth-message {
+  min-height: 22px;
+  margin: 8px 0 12px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.auth-message.is-error {
+  color: #b00020;
+}
+
+.auth-message.is-success {
+  color: #137333;
+}
+
+.auth-form {
+  display: none;
+}
+
+.auth-form.is-active {
+  display: grid;
+  gap: 12px;
+}
+
+.auth-form label {
+  display: grid;
+  gap: 6px;
+  font-weight: 700;
+}
+
+.auth-form input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid rgba(0,0,0,.2);
+  border-radius: 8px;
+  padding: 11px 12px;
+  font: inherit;
+}
+
+.auth-submit {
+  background: #111;
+  color: #fff;
+  border-radius: 8px;
+}
+
+.auth-user {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 14px;
+  font-weight: 700;
+}
+
 /* Адаптив */
 @media (max-width: 720px){
   .tip-grid{ grid-template-columns:1fr; }
+  .auth-nav,
+  .auth-user {
+    justify-content: center;
+    margin: 10px 0 0;
+  }
 }

@@ -1,0 +1,23 @@
+{
+  "name": "japan-travel",
+  "version": "1.0.0",
+  "description": "Japan travel project with MySQL and Sequelize examples.",
+  "main": "src/sequelize-demo.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "sql": "node src/mysql2-demo.js",
+    "sequelize": "node src/sequelize-demo.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.22.3",
+    "passport": "^0.7.0",
+    "passport-google-oauth20": "^2.0.0",
+    "sequelize": "^6.37.8"
+  }
+}
